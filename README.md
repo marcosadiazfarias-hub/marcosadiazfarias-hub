@@ -1,6 +1,6 @@
 # Olá, eu sou o Marcos André Díaz Farias 👋
 
-Desenvolvedor Backend Java de São José-SC, com mais de 5 anos em projetos de alta criticidade nos setores financeiro, bancário e de telecomunicações (Santander, C6 Bank, Itaú, Banco BV e TIM, via Accenture).
+Desenvolvedor Backend Java de São José-SC, com mais de 4 anos em projetos de alta criticidade nos setores financeiro, bancário e de telecomunicações (Santander, C6 Bank, Itaú, Banco BV e TIM, via Accenture).
 
 Trabalho com Java, Spring Boot, Quarkus, microsserviços, APIs REST, Apache Kafka, Camunda/Zeebe e PostgreSQL — com testes, observabilidade e qualidade de código como parte do trabalho, não como etapa opcional.
 
